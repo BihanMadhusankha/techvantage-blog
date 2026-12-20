@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
 // Simple markdown-to-html converter for markdown-authored guides
 function formatContent(content: string) {
   return content
-    .replace(/^# (.*$)/gm, '<h1 class="text-3xl font-bold my-6 uppercase tracking-tighter">$1</h1>')
+    .replace(/^# (.*$)/gm, '<h2 class="text-3xl font-bold my-6 tracking-tight">$1</h2>')
     .replace(/^## (.*$)/gm, '<h2 class="text-2xl font-bold mt-12 mb-6 border-b pb-2">$1</h2>')
     .replace(/^### (.*$)/gm, '<h3 class="text-xl font-bold mt-8 mb-4">$1</h3>')
     .replace(/^\- (.*$)/gm, '<li class="ml-4 list-disc">$1</li>')
@@ -51,13 +51,13 @@ function formatContent(content: string) {
     .filter((p) => p.length > 0)
     .map((p) =>
       p.startsWith('<h') ||
-      p.startsWith('<li') ||
-      p.startsWith('<block') ||
-      p.startsWith('<div') ||
-      p.startsWith('<figure') ||
-      p.startsWith('<img') ||
-      p.startsWith('<table') ||
-      p.startsWith('<ul')
+        p.startsWith('<li') ||
+        p.startsWith('<block') ||
+        p.startsWith('<div') ||
+        p.startsWith('<figure') ||
+        p.startsWith('<img') ||
+        p.startsWith('<table') ||
+        p.startsWith('<ul')
         ? p
         : `<p class="mb-4 leading-relaxed">${p}</p>`
     )

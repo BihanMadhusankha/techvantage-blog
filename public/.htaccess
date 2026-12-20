@@ -15,7 +15,11 @@
   RewriteRule ^blog/apple-face-id-explained/?$ /blog/iphone-18-pro-pricing-features/ [L,R=301]
   RewriteRule ^blog/bloomberg-iphone-fold-touch-id/?$ /blog/foldable-iphone-ultra-liquid-metal-hinge-2026/ [L,R=301]
 
-  # Redirect if ending in .html to remove the .html extension
+  # Redirect /index.html cleanly to / (avoid redirecting to /index/ 404)
+  RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(.*)index\.html\ HTTP
+  RewriteRule ^(.*)index\.html$ https://www.techvantage.blog/$1 [R=301,L]
+
+  # Redirect other .html URLs to trailing-slash clean URLs
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html\ HTTP
   RewriteRule ^(.*)\.html$ /$1/ [R=301,L]
 

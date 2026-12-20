@@ -97,9 +97,9 @@ export default function MetaAILayoffsPage() {
         </div>
       </div>
 
-      
-        {/* Advertisement Banner */}
-        <AdPlaceholder type="header" />
+
+      {/* Advertisement Banner */}
+      <AdPlaceholder type="header" />
 
       <div className="prose dark:prose-invert lg:prose-xl max-w-none prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 hover:prose-a:text-blue-500 prose-strong:text-neutral-900 dark:prose-strong:text-neutral-100 prose-img:rounded-3xl">
 
@@ -108,14 +108,14 @@ export default function MetaAILayoffsPage() {
         </p>
 
         <p>
-          The artificial intelligence revolution is no longer just a distant promise; it is fundamentally altering the corporate landscape today. <strong>Meta</strong>, the parent company of Facebook, Instagram, and WhatsApp, has announced plans to cut exactly <strong>10 percent of its workforce</strong>. 
+          The artificial intelligence revolution is no longer just a distant promise; it is fundamentally altering the corporate landscape today. <strong>Meta</strong>, the parent company of Facebook, Instagram, and WhatsApp, has announced plans to cut exactly <strong>10 percent of its workforce</strong>.
         </p>
         <p>
           According to an internal memo circulated on Thursday, the layoffs will affect approximately <strong>8,000 employees</strong>. Furthermore, the company is immediately closing another <strong>6,000 open roles</strong>. The cuts, scheduled to begin on May 20, 2026, represent one of the most aggressive shifts toward AI-driven efficiency in the tech industry to date.
         </p>
 
         <h2 className="text-3xl md:text-4xl mt-16 mb-8 text-neutral-900 dark:text-neutral-50">Funding the AI Future</h2>
-        
+
         <p>
           Meta concluded 2025 with more than 78,000 employees, but CEO <strong>Mark Zuckerberg</strong> has increasingly signaled a pivot. As Meta spends heavily on developing massive AI infrastructure—projecting capital expenditures between $115 billion and $135 billion for 2026—the company is seeking ways to offset these astronomical investments.
         </p>
@@ -189,7 +189,7 @@ export default function MetaAILayoffsPage() {
 
         <h3 className="text-2xl mt-12 mb-6 text-neutral-900 dark:text-white">Looking Ahead</h3>
         <p>
-          A spokesman for Meta confirmed the 10 percent cuts but declined to offer further comment. As the May 20th transition date approaches, the tech world is watching closely. 
+          A spokesman for Meta confirmed the 10 percent cuts but declined to offer further comment. As the May 20th transition date approaches, the tech world is watching closely.
         </p>
 
         <p>
@@ -197,9 +197,9 @@ export default function MetaAILayoffsPage() {
         </p>
       </div>
 
-      
-        {/* In-Article Advertisement */}
-        <AdPlaceholder type="content" description="In-Article Advertisement" />
+
+      {/* In-Article Advertisement */}
+      <AdPlaceholder type="content" description="In-Article Advertisement" />
 
       {/* FAQ Section */}
       <div className="mt-24 p-8 md:p-14 border rounded-[3rem] bg-white dark:bg-neutral-900 lg:bg-transparent lg:dark:bg-transparent lg:shadow-none shadow-xl border-neutral-200 dark:border-neutral-800">

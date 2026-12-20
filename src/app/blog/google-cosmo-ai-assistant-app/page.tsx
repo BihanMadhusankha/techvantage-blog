@@ -146,7 +146,7 @@ export default function GoogleCosmoAIPage() {
         </ul>
 
         <p>
-          The fact that Google is testing a "Nano Only" mode proves they are taking the <a href="/blog/setup-run-local-llms-windows-2026-npu-gpu">local AI computing trend</a> very seriously, offering a stark contrast to cloud-reliant competitors.
+          The fact that Google is testing a "Nano Only" mode proves they are taking the <Link href="/blog/setup-run-local-llms-windows-2026-npu-gpu">local AI computing trend</Link> very seriously, offering a stark contrast to cloud-reliant competitors.
         </p>
 
         <div className="my-12 p-8 rounded-3xl bg-blue-50 dark:bg-blue-900/10 border border-blue-200 dark:border-blue-900 shadow-inner">

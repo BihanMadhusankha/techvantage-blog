@@ -1,21 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Metadata } from 'next';
+import { constructMetadata } from '@/lib/seo';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
-export const metadata: Metadata = {
-  title: 'US Presses UK to Secure Quantum Computing Supply Chains: A 2026 Tech Stand-off',
-  description: 'US CTO Ethan Klein leads a delegation to London to address critical vulnerabilities in quantum semiconductor manufacturing and rare earth supply chains.',
-  alternates: {
-    canonical: '/blog/us-uk-quantum-supply-chain-security-2026/',
-  },
-  openGraph: {
-    title: 'Quantum Supply Chain Security: The US-UK 2026 Strategic Alliance',
-    description: 'De-risking the future of computation through transatlantic cooperation.',
-    url: 'https://www.techvantage.blog/blog/us-uk-quantum-supply-chain-security-2026/',
-    images: ['/blog/quantum-supply-chain-hero.webp'],
-  },
-};
+export const metadata = constructMetadata({
+  path: '/blog/us-uk-quantum-supply-chain-security-2026/',
+  title: 'US Presses UK to Secure Quantum Computing Supply Chains',
+  description:
+    'US CTO Ethan Klein leads a delegation to London to address vulnerabilities in quantum semiconductor manufacturing and rare earth supply chains.',
+  image: '/blog/quantum-supply-chain-hero.webp',
+});
 
 export default function QuantumSupplyChainPage() {
   return (

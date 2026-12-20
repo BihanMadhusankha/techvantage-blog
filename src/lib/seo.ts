@@ -2,15 +2,72 @@ import { Metadata } from 'next';
 
 export const SITE_CONFIG = {
   name: 'TechVantage',
-  description: 'The premier destination for 2026 tech trends, AI agent deployment, and next-gen hardware guides.',
-  url: 'https://www.techvantage.blog', // Updated to match GSC configuration
-
+  description:
+    'Independent, fact-checked analysis of AI models, next-gen hardware, software security, and practical developer guides.',
+  url: 'https://www.techvantage.blog',
   ogImage: '/hero/tech_hero_banner.webp',
-  links: {
-    twitter: 'https://twitter.com/techvantage',
-    github: 'https://github.com/techvantage',
-  },
 };
+
+function normalizeTrailingUrl(url: string): string {
+  if (!url) return `${SITE_CONFIG.url}/`;
+  if (url.includes('#') || url.includes('?')) return url;
+  return url.endsWith('/') ? url : `${url}/`;
+}
+
+function stripMarkdownFormatting(text: string): string {
+  return text
+    .replace(/\*\*(.*?)\*\*/g, '$1')
+    .replace(/\*(.*?)\*/g, '$1')
+    .replace(/`(.*?)`/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function optimizeMetaTitle(rawTitle: string): { text: string; useBrandSuffix: boolean } {
+  const cleaned = rawTitle
+    .replace(/\s*[—–\-:|]\s*(?:Full\s+)?Fact-Checked\s+(?:Breakdown|Analysis|Review|Guide)\s*$/i, '')
+    .replace(/\s*\|\s*TechVantage\s*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const maxTotal = 68;
+  const suffixLen = ` | ${SITE_CONFIG.name}`.length; // 14
+
+  if (cleaned.length + suffixLen <= maxTotal) {
+    return { text: cleaned, useBrandSuffix: true };
+  }
+
+  if (cleaned.length <= maxTotal) {
+    return { text: cleaned, useBrandSuffix: false };
+  }
+
+  // Trim cleanly at word boundary (preferring natural colon/dash pause when available)
+  const slice = cleaned.slice(0, maxTotal - 1);
+  const pauseIdx = Math.max(slice.lastIndexOf(': '), slice.lastIndexOf(' — '), slice.lastIndexOf(' - '));
+  if (pauseIdx >= 36) {
+    return { text: slice.slice(0, pauseIdx).trim(), useBrandSuffix: false };
+  }
+  const spaceIdx = slice.lastIndexOf(' ');
+  const trimmed = (spaceIdx > 36 ? slice.slice(0, spaceIdx) : slice).replace(/[,:;\-—–]+$/, '').trim();
+  return { text: `${trimmed}…`, useBrandSuffix: false };
+}
+
+function optimizeMetaDescription(rawDesc: string): string {
+  const cleaned = rawDesc.replace(/\s+/g, ' ').trim();
+  if (cleaned.length <= 158) return cleaned;
+
+  // Prefer ending cleanly at a sentence boundary between 95 and 158 chars
+  const slice = cleaned.slice(0, 158);
+  const sentenceEnd = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('! '), slice.lastIndexOf('? '));
+  if (sentenceEnd >= 95) {
+    return slice.slice(0, sentenceEnd + 1).trim();
+  }
+
+  const trimSlice = cleaned.slice(0, 155);
+  const spaceIdx = trimSlice.lastIndexOf(' ');
+  const base = (spaceIdx > 90 ? trimSlice.slice(0, spaceIdx) : trimSlice).replace(/[,:;\-—–]+$/, '').trim();
+  return `${base}…`;
+}
 
 export function constructMetadata({
   title = SITE_CONFIG.name,
@@ -33,20 +90,31 @@ export function constructMetadata({
       : `/${path.replace(/^\/+|\/+$/g, '')}/`
     : undefined;
 
+  const isRootDefault = title === SITE_CONFIG.name;
+  const optimizedTitle = isRootDefault ? null : optimizeMetaTitle(title);
+  const metaDescription = optimizeMetaDescription(description);
+  const resolvedOgTitle = isRootDefault
+    ? `${SITE_CONFIG.name} — AI, Hardware & Software Analysis`
+    : optimizedTitle!.text;
+
   return {
-    title: {
-      default: title,
-      template: `%s | ${SITE_CONFIG.name}`,
-    },
-    description,
+    title: isRootDefault
+      ? {
+          default: `${SITE_CONFIG.name} — AI, Hardware & Software Analysis`,
+          template: `%s | ${SITE_CONFIG.name}`,
+        }
+      : optimizedTitle!.useBrandSuffix
+        ? optimizedTitle!.text
+        : { absolute: optimizedTitle!.text },
+    description: metaDescription,
     ...(normalizedPath && {
       alternates: {
         canonical: normalizedPath,
       },
     }),
     openGraph: {
-      title,
-      description,
+      title: resolvedOgTitle,
+      description: metaDescription,
       ...(normalizedPath && {
         url: `${SITE_CONFIG.url}${normalizedPath}`,
       }),
@@ -60,10 +128,9 @@ export function constructMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title,
-      description,
+      title: resolvedOgTitle,
+      description: metaDescription,
       images: [image],
-      creator: '@techvantage',
     },
     icons,
     metadataBase: new URL(SITE_CONFIG.url),
@@ -81,12 +148,16 @@ export function generateOrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: SITE_CONFIG.name,
-    url: SITE_CONFIG.url,
-    logo: `${SITE_CONFIG.url}/logo.png`,
-    sameAs: [
-      SITE_CONFIG.links.twitter,
-      SITE_CONFIG.links.github,
-    ],
+    url: `${SITE_CONFIG.url}/`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${SITE_CONFIG.url}/logo.png`,
+    },
+    founder: {
+      '@type': 'Person',
+      name: 'Bihan Madhusankha',
+      url: `${SITE_CONFIG.url}/about/`,
+    },
   };
 }
 
@@ -94,28 +165,39 @@ export function generateBlogPostSchema({
   title,
   description,
   date,
+  dateModified,
   url,
   image,
-  author = 'TechVantage Editorial',
+  author = 'Bihan Madhusankha',
 }: {
   title: string;
   description: string;
   date: string;
+  dateModified?: string;
   url: string;
   image: string;
   author?: string;
 }) {
+  const normalizedUrl = normalizeTrailingUrl(url);
+  const absoluteImage = image.startsWith('http') ? image : `${SITE_CONFIG.url}${image}`;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': normalizedUrl,
+    },
     headline: title,
     description: description,
-    image: image,
+    image: absoluteImage,
     datePublished: date,
-    url: url,
+    dateModified: dateModified ?? date,
+    url: normalizedUrl,
     author: {
       '@type': 'Person',
       name: author,
+      url: `${SITE_CONFIG.url}/about/`,
     },
     publisher: {
       '@type': 'Organization',
@@ -132,32 +214,43 @@ export function generateTechnicalArticleSchema({
   title,
   description,
   date,
+  dateModified,
   url,
   image,
-  author = 'TechVantage Editorial',
+  author = 'Bihan Madhusankha',
   dependencies = [],
   proficiencyLevel = 'Intermediate',
 }: {
   title: string;
   description: string;
   date: string;
+  dateModified?: string;
   url: string;
   image: string;
   author?: string;
   dependencies?: string[];
   proficiencyLevel?: string;
 }) {
+  const normalizedUrl = normalizeTrailingUrl(url);
+  const absoluteImage = image.startsWith('http') ? image : `${SITE_CONFIG.url}${image}`;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': normalizedUrl,
+    },
     headline: title,
     description: description,
-    image: image,
+    image: absoluteImage,
     datePublished: date,
-    url: url,
+    dateModified: dateModified ?? date,
+    url: normalizedUrl,
     author: {
       '@type': 'Person',
       name: author,
+      url: `${SITE_CONFIG.url}/about/`,
     },
     proficiencyLevel: proficiencyLevel,
     dependencies: dependencies.join(', '),
@@ -176,7 +269,7 @@ export function generateProductReviewSchema({
   title,
   itemReviewed,
   reviewRating,
-  author = 'TechVantage',
+  author = 'Bihan Madhusankha',
   pros = [],
   cons = [],
 }: {
@@ -203,6 +296,7 @@ export function generateProductReviewSchema({
     author: {
       '@type': 'Person',
       name: author,
+      url: `${SITE_CONFIG.url}/about/`,
     },
     positiveNotes: {
       '@type': 'ItemList',
@@ -229,10 +323,10 @@ export function generateFAQSchema(faqs: { question: string; answer: string }[]) 
     '@type': 'FAQPage',
     mainEntity: faqs.map((faq) => ({
       '@type': 'Question',
-      name: faq.question,
+      name: stripMarkdownFormatting(faq.question),
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer,
+        text: stripMarkdownFormatting(faq.answer),
       },
     })),
   };
@@ -249,12 +343,14 @@ export function generateHowToSchema({
   steps: { name: string; text: string; image?: string }[];
   image: string;
 }) {
+  const absoluteImage = image.startsWith('http') ? image : `${SITE_CONFIG.url}${image}`;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     name: name,
     description: description,
-    image: image,
+    image: absoluteImage,
     step: steps.map((step, index) => ({
       '@type': 'HowToStep',
       name: step.name,

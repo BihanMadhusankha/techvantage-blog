@@ -98,9 +98,9 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
       </div>
 
-      
-        {/* Advertisement Banner */}
-        <AdPlaceholder type="header" />
+
+      {/* Advertisement Banner */}
+      <AdPlaceholder type="header" />
 
       <div className="prose dark:prose-invert lg:prose-xl max-w-none prose-headings:font-black prose-a:text-purple-600 dark:prose-a:text-purple-400 hover:prose-a:text-purple-500 prose-strong:text-neutral-900 dark:prose-strong:text-white prose-img:rounded-3xl font-sans">
 
@@ -136,7 +136,7 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
 
         <p>
-          The 2025 federal agency AI inventory documents outline more than 400 publicly identified generative AI deployments across all non-military, non-intelligence branches of government. 
+          The 2025 federal agency AI inventory documents outline more than 400 publicly identified generative AI deployments across all non-military, non-intelligence branches of government.
         </p>
 
         <p>
@@ -184,7 +184,7 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
 
         <p>
-          According to contracting logs, Grok’s federal deployments are limited to just three test runs: a trial capacity at the Election Assistance Commission (EAC) and a limited research sandbox at the Energy Department's Lawrence Livermore National Laboratory. 
+          According to contracting logs, Grok’s federal deployments are limited to just three test runs: a trial capacity at the Election Assistance Commission (EAC) and a limited research sandbox at the Energy Department's Lawrence Livermore National Laboratory.
         </p>
 
         <p>
@@ -204,7 +204,7 @@ export default function GrokGovernmentAdoptionPage() {
         </p>
 
         <blockquote>
-          "It suggests the model lacks the security rigor required at the federal level, which will be a major red flag for corporate buyers. Without government validation, the $1.75 trillion valuation looks less like a solid floor and more like a high ceiling." 
+          "It suggests the model lacks the security rigor required at the federal level, which will be a major red flag for corporate buyers. Without government validation, the $1.75 trillion valuation looks less like a solid floor and more like a high ceiling."
           <cite>— Vineet Jain, CEO of Egnyte, in a statement to Reuters</cite>
         </blockquote>
 
@@ -229,9 +229,9 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
 
         <p>
-          This Washington stalemate is a potential disaster for SpaceX's upcoming IPO, projected to be the largest stock market debut in corporate history. 
+          This Washington stalemate is a potential disaster for SpaceX's upcoming IPO, projected to be the largest stock market debut in corporate history.
         </p>
-        
+
         <p>
           In recent regulatory disclosures, SpaceX outlined that its skyrocketing $1.75 trillion valuation isn't justified merely by rocket launches or its Starlink satellite internet constellation. Instead, SpaceX claimed it expects to generate the vast majority of its long-term revenue from building custom artificial intelligence networks for multinational corporations and federal bodies—a market opportunity it values at a staggering **$26.5 trillion**.
         </p>
@@ -303,9 +303,9 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
       </div>
 
-      
-        {/* In-Article Advertisement */}
-        <AdPlaceholder type="content" description="In-Article Advertisement" />
+
+      {/* In-Article Advertisement */}
+      <AdPlaceholder type="content" description="In-Article Advertisement" />
 
       {/* FAQ Section */}
       <div className="mt-20 p-8 md:p-12 rounded-[3rem] bg-gradient-to-b from-neutral-50 to-white dark:from-neutral-900 dark:to-neutral-950 shadow-lg border border-neutral-200 dark:border-neutral-800">
@@ -327,7 +327,7 @@ export default function GrokGovernmentAdoptionPage() {
         </div>
       </div>
 
-      
+
       {/* Advertisement Before Related Posts */}
       <AdPlaceholder type="content" description="Post-Article Advertisement" />
 
@@ -336,8 +336,8 @@ export default function GrokGovernmentAdoptionPage() {
         <div className="grid md:grid-cols-2 gap-10">
           <Link href="/blog/anthropic-claude-opus-4-7-release-guide" className="group relative">
             <div className="relative aspect-[16/10] mb-6 overflow-hidden rounded-2xl bg-neutral-100 shadow-md">
-              <Image 
-                src="/blog/claude-opus-4-7-hero.webp" 
+              <Image
+                src="/blog/claude-opus-4-7-hero.webp"
                 alt="Claude Opus 4.7 Guide"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -349,8 +349,8 @@ export default function GrokGovernmentAdoptionPage() {
           </Link>
           <Link href="/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026" className="group relative">
             <div className="relative aspect-[16/10] mb-6 overflow-hidden rounded-2xl bg-neutral-100 shadow-md">
-              <Image 
-                src="/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026/grok_4_5_hero.webp" 
+              <Image
+                src="/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026/grok_4_5_hero.webp"
                 alt="SpaceXAI Grok 4.5 Benchmarks and Pricing"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"

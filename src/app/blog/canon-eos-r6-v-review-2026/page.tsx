@@ -6,7 +6,7 @@ import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 export const metadata = constructMetadata({
   path: '/blog/canon-eos-r6-v-review-2026/',
   title: "Canon EOS R6 V Review: A Pro Vlogging Camera at a Mirrorless Price",
-  description: "With a 33MP sensor, 7K RAW video, 3:2 open gate, active fan cooling, and 7.5-stop IBIS, Canon's $2,500 R6 V targets video creators. Read our hands-on fact-checked review.",
+  description: "With a 33MP sensor, 7K RAW video, 3:2 open gate, active fan cooling, and 7.5-stop IBIS, Canon's $2,500 R6 V targets video creators. Read our fact-checked specs and competition breakdown.",
   image: "/blog/canon-eos-r6-v-review-2026/canon_r6v_hero.webp",
 });
 
@@ -36,7 +36,7 @@ export default function CanonEOSR6VBlog() {
 
   const blogSchema = generateBlogPostSchema({
     title: "Canon EOS R6 V Review: A Pro Vlogging Camera at a Mirrorless Price",
-    description: "With a 33MP sensor, 7K RAW video, 3:2 open gate, active fan cooling, and 7.5-stop IBIS, Canon's $2,500 R6 V targets video creators. Read our hands-on fact-checked review.",
+    description: "With a 33MP sensor, 7K RAW video, 3:2 open gate, active fan cooling, and 7.5-stop IBIS, Canon's $2,500 R6 V targets video creators. Read our fact-checked specs and competition breakdown.",
     date: "2026-07-27",
     url: "https://www.techvantage.blog/blog/canon-eos-r6-v-review-2026",
     image: "https://www.techvantage.blog/blog/canon-eos-r6-v-review-2026/canon_r6v_hero.webp",
@@ -67,7 +67,7 @@ export default function CanonEOSR6VBlog() {
           Canon EOS R6 V Review: A Pro Vlogging Camera at a Mirrorless Price
         </h1>
         <p className="text-lg text-neutral-600 dark:text-neutral-400 mb-8 max-w-2xl">
-          With a 33MP full-frame sensor, 7K RAW video, 3:2 open gate, and internal active cooling, Canon’s $2,500 video powerhouse leaves rival vlogging cameras in the dust. Here is our hands-on, fact-checked analysis.
+          With a 33MP full-frame sensor, 7K RAW video, 3:2 open gate, and internal active cooling, Canon’s $2,500 video powerhouse leaves rival vlogging cameras in the dust. Here is our fact-checked specs and field-test analysis.
         </p>
 
         {/* Author & Score Bar */}

@@ -2,7 +2,8 @@ import { constructMetadata } from "@/lib/seo";
 
 export const metadata = constructMetadata({
   title: "Terms of Service",
-  description: "Rules and guidelines for using the TechVantage platform.",
+  description:
+    "Read the Terms of Service, intellectual property rules, editorial disclaimers, and usage guidelines for TechVantage.",
   path: "/terms/",
 });
 
