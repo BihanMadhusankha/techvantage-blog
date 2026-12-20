@@ -38,9 +38,9 @@ export default function QuantumSupplyChainPage() {
         />
       </div>
 
-      
-        {/* Advertisement Banner */}
-        <AdPlaceholder type="header" />
+
+      {/* Advertisement Banner */}
+      <AdPlaceholder type="header" />
 
       <div className="prose prose-lg dark:prose-invert max-w-none">
         <p>
@@ -49,7 +49,7 @@ export default function QuantumSupplyChainPage() {
 
         <h2 id="supply-chain-vulnerabilities">The Nodes of Vulnerability: Semiconductors and Rare Earths</h2>
         <p>
-          The US delegation's primary objective is to address what Klein calls the "critical nodes" of the quantum supply chain. These include specialized <strong>semiconductor manufacturing</strong> processes and the sourcing of <strong>rare earth metals</strong>—materials that are currently central to the fabrication of stable qubits. 
+          The US delegation's primary objective is to address what Klein calls the "critical nodes" of the quantum supply chain. These include specialized <strong>semiconductor manufacturing</strong> processes and the sourcing of <strong>rare earth metals</strong>—materials that are currently central to the fabrication of stable qubits.
         </p>
         <p>
           "There are critical nodes of a quantum supply chain that do come from Europe," Klein told the Financial Times. "We want to ensure that we’re adequately supporting the sector through aligning policies and greater harmonization."
@@ -125,7 +125,7 @@ export default function QuantumSupplyChainPage() {
         </div>
       </div>
 
-      
+
       {/* Advertisement Before Related Posts */}
       <AdPlaceholder type="content" description="Post-Article Advertisement" />
 
