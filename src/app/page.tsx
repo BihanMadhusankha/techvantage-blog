@@ -4,18 +4,25 @@ import { Hero } from '@/components/home/Hero';
 import { Sidebar } from '@/components/home/Sidebar';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 import { POSTS } from '@/lib/posts';
-import { constructMetadata, generateOrganizationSchema } from '@/lib/seo';
+import {
+  constructMetadata,
+  generateHomepageCollectionSchema,
+  generateOrganizationSchema,
+  generateWebSiteSchema,
+} from '@/lib/seo';
 
 export const metadata = constructMetadata({
   path: '/',
 });
 
 export default function HomePage() {
-  const organizationSchema = generateOrganizationSchema();
-
   const latestPosts = [...POSTS]
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, 10);
+
+  const organizationSchema = generateOrganizationSchema();
+  const webSiteSchema = generateWebSiteSchema();
+  const collectionSchema = generateHomepageCollectionSchema(latestPosts);
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -23,6 +30,16 @@ export default function HomePage() {
         id="json-ld-org"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <script
+        id="json-ld-website"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+      />
+      <script
+        id="json-ld-collection"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
       />
 
       <Hero />

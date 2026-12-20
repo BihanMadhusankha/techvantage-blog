@@ -6,6 +6,7 @@ export const SITE_CONFIG = {
     'Independent, fact-checked analysis of AI models, next-gen hardware, software security, and practical developer guides.',
   url: 'https://www.techvantage.blog',
   ogImage: '/hero/tech_hero_banner.webp',
+  email: 'techvantage@techvantage.blog',
 };
 
 function normalizeTrailingUrl(url: string): string {
@@ -147,16 +148,100 @@ export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${SITE_CONFIG.url}/#organization`,
     name: SITE_CONFIG.name,
     url: `${SITE_CONFIG.url}/`,
+    description: SITE_CONFIG.description,
+    email: SITE_CONFIG.email,
     logo: {
       '@type': 'ImageObject',
       url: `${SITE_CONFIG.url}/logo.png`,
     },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Moratuwa',
+      addressRegion: 'Western Province',
+      addressCountry: 'LK',
+    },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'editorial',
+        email: SITE_CONFIG.email,
+        url: `${SITE_CONFIG.url}/contact/`,
+        availableLanguage: ['English', 'Sinhala'],
+      },
+    ],
     founder: {
       '@type': 'Person',
       name: 'Bihan Madhusankha',
       url: `${SITE_CONFIG.url}/about/`,
+    },
+  };
+}
+
+export function generateWebSiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_CONFIG.url}/#website`,
+    name: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/`,
+    description: SITE_CONFIG.description,
+    inLanguage: 'en',
+    publisher: {
+      '@id': `${SITE_CONFIG.url}/#organization`,
+    },
+  };
+}
+
+export function generateHomepageCollectionSchema(
+  posts: {
+    title: string;
+    slug: string;
+    description: string;
+    date: string;
+    image: string;
+    author: string;
+  }[]
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${SITE_CONFIG.url}/#webpage`,
+    name: `${SITE_CONFIG.name} — Latest Tech News, AI & Hardware Guides`,
+    url: `${SITE_CONFIG.url}/`,
+    description: SITE_CONFIG.description,
+    isPartOf: {
+      '@id': `${SITE_CONFIG.url}/#website`,
+    },
+    about: {
+      '@id': `${SITE_CONFIG.url}/#organization`,
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: posts.map((post, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'BlogPosting',
+          headline: post.title,
+          description: post.description,
+          url: `${SITE_CONFIG.url}/blog/${post.slug}/`,
+          datePublished: post.date,
+          image: post.image.startsWith('http')
+            ? post.image
+            : `${SITE_CONFIG.url}${post.image}`,
+          author: {
+            '@type': 'Person',
+            name: post.author,
+            url: `${SITE_CONFIG.url}/about/`,
+          },
+          publisher: {
+            '@id': `${SITE_CONFIG.url}/#organization`,
+          },
+        },
+      })),
     },
   };
 }

@@ -14,6 +14,15 @@ export function Footer() {
             <p className="text-sm text-neutral-600 dark:text-neutral-400 max-w-xs">
               Independent, fact-checked guides, hardware reviews, and AI analysis for developers and tech enthusiasts.
             </p>
+            <p className="text-sm text-neutral-600 dark:text-neutral-400 mt-4">
+              Editorial Inquiries:{' '}
+              <a
+                href="mailto:techvantage@techvantage.blog"
+                className="font-medium text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                techvantage@techvantage.blog
+              </a>
+            </p>
           </div>
 
           {/* Categories column */}

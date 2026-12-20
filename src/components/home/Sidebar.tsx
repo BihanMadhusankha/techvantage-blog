@@ -73,6 +73,15 @@ export function Sidebar() {
         <p className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
           Independent, fact-checked coverage of AI, software engineering, and next-gen hardware edited by Bihan Madhusankha.
         </p>
+        <p className="text-xs text-neutral-600 dark:text-neutral-400">
+          Email:{' '}
+          <a
+            href="mailto:techvantage@techvantage.blog"
+            className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+          >
+            techvantage@techvantage.blog
+          </a>
+        </p>
         <div className="flex items-center gap-4 text-xs font-bold pt-1">
           <Link href="/about" className="text-blue-600 hover:underline">
             Editorial Standards

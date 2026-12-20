@@ -1,0 +1,12 @@
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-Agent: Googlebot
+Allow: /
+
+User-Agent: Mediapartners-Google
+Allow: /
+
+Host: https://www.techvantage.blog
+Sitemap: https://www.techvantage.blog/sitemap.xml

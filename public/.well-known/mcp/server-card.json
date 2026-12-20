@@ -1,0 +1,69 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "blog.techvantage/editorial",
+  "title": "TechVantage Editorial",
+  "version": "1.0.0",
+  "description": "Independent, fact-checked analysis of artificial intelligence, next-generation hardware, software security, and practical developer guides. Exposes browser-side WebMCP tools and Markdown/JSON resources.",
+  "websiteUrl": "https://www.techvantage.blog/",
+  "documentationUrl": "https://www.techvantage.blog/llms.txt",
+  "endpoint": "https://www.techvantage.blog/",
+  "serverInfo": {
+    "name": "TechVantage Editorial",
+    "version": "1.0.0"
+  },
+  "icons": [
+    {
+      "src": "https://www.techvantage.blog/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "webmcp",
+      "url": "https://www.techvantage.blog/"
+    }
+  ],
+  "supportedProtocolVersions": [
+    "2025-11-25"
+  ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_articles",
+      "description": "Search TechVantage articles by keyword and optional category (AI, Hardware, Software, Tutorials)."
+    },
+    {
+      "name": "get_latest_articles",
+      "description": "Retrieve the most recent TechVantage articles, optionally filtered by category."
+    },
+    {
+      "name": "get_editorial_contact",
+      "description": "Return TechVantage editorial contact details, publisher information, and policy URLs."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://www.techvantage.blog/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://www.techvantage.blog/index.md",
+      "name": "Homepage Markdown",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://www.techvantage.blog/articles-index.json",
+      "name": "Articles Catalog JSON",
+      "mimeType": "application/json"
+    }
+  ]
+}

@@ -34,6 +34,9 @@ export default function RootLayout({
           href="/hero/tech_hero_banner.webp"
           type="image/webp"
         />
+        {/* Machine-readable Markdown & LLM discovery links */}
+        <link rel="alternate" type="text/markdown" href="/index.md" title="TechVantage Homepage (Markdown)" />
+        <link rel="describedby" type="text/markdown" href="/llms.txt" title="TechVantage llms.txt" />
         {/* Google Analytics — deferred, non-blocking */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-THT96WD1M5"
