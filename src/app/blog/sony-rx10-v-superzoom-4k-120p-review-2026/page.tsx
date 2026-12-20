@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/sony-rx10-v-superzoom-4k-120p-review-2026/',
   title: "Sony RX10 V Superzoom Review: 4K 120p, AI AF, and a $2,300 Price Tag",
   description: "Sony's long-awaited RX10 V is here with a major design overhaul, a dedicated deep-learning AI processor, 4K 120p video, and 30 fps burst shooting. Is this superzoom worth $2,299.99?",
   image: "/blog/sony-rx10-v-superzoom-4k-120p-review-2026/sony_rx10v_hero.webp",

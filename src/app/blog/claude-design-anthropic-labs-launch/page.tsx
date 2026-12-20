@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/claude-design-anthropic-labs-launch/',
   title: "Claude Design by Anthropic Labs: The New Era of AI Visual Collaboration",
   description: "Anthropic Labs launches Claude Design, an AI-powered visual collaboration tool. Powered by Claude Opus 4.7, it helps teams generate, refine, and deploy polished designs, prototypes, and presentations.",
   image: "/blog/claude-design-interface.webp",

@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/kids-act-house-passed-children-online-safety-2026/',
   title: "KIDS Act Passes House 267-117: What the Children's Online Safety Law Means for US Families, Big Tech & Free Speech",
   description: "The House passed the bipartisan KIDS Act on June 29, 2026 — requiring parental controls, AI chatbot rules, age verification, and restricting data targeting of minors. Full fact-checked breakdown of every provision, EFF criticism, and Senate outlook.",
   image: '/blog/kids-act-house-passed-children-online-safety-2026/kids_act_house_vote_hero.webp',

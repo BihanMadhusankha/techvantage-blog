@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/sundar-pichai-ai-graduates-stanford-2026/',
   title: "Sundar Pichai Says Graduates Booing AI Will Shape Its Future — And Live With the Consequences",
   description: "Google CEO Sundar Pichai prepares for Stanford's 2026 commencement amid a wave of graduates booing tech executives over AI. A fact-checked deep-dive into the real anxieties, data, and what Pichai actually said on the Hard Fork podcast.",
   image: "/blog/sundar-pichai-ai-graduates-stanford-2026/sundar_pichai_graduates_hero.webp",

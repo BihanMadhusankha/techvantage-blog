@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/canon-eos-r6-v-review-2026/',
   title: "Canon EOS R6 V Review: A Pro Vlogging Camera at a Mirrorless Price",
   description: "With a 33MP sensor, 7K RAW video, 3:2 open gate, active fan cooling, and 7.5-stop IBIS, Canon's $2,500 R6 V targets video creators. Read our hands-on fact-checked review.",
   image: "/blog/canon-eos-r6-v-review-2026/canon_r6v_hero.webp",

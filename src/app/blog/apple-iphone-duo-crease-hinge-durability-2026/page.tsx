@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-iphone-duo-crease-hinge-durability-2026/',
   title: "Apple Exec Says 'Hold Us Accountable' on iPhone Duo Crease: The Science of Matte Nano-Texture & Torque",
   description: "Apple hardware VP Tom Marieb tells TechRadar to 'hold us accountable' on the iPhone Duo crease. Here is how matte nano-texture glass, automotive torque engineering, and Ceramic Shield 2 aim to solve foldables' biggest flaw.",
   image: "/blog/apple-iphone-duo-crease-hinge-durability-2026/iphone_duo_hero.webp",
@@ -147,7 +148,7 @@ export default function AppleIPhoneDuoCreaseBlog() {
           The Optical Physics of Nano-Texture: Why Specularity Was the Real Enemy
         </h2>
         <p>
-          When smartphone reviewers complain about the crease on foldable phones like the <Link href="/blog/galaxy-z-fold-8-599-deal-2026" className="text-blue-600 hover:underline">Samsung Galaxy Z Fold series</Link>, they aren’t just feeling it with their fingertips — they are seeing the specular reflection of overhead lights bend across the dip. 
+          When smartphone reviewers complain about the crease on foldable phones like the <Link href="/blog/galaxy-z-fold-8-599-deal-2026" className="text-blue-600 hover:underline">Samsung Galaxy Z Fold series</Link>, they aren’t just feeling it with their fingertips — they are seeing the specular reflection of overhead lights bend across the dip.
         </p>
         <p>
           Glossy glass surfaces act like curved funhouse mirrors. When a flat mirror develops even a fraction-of-a-millimeter dip, reflected light distorts sharply, magnifying the topology difference straight into the user’s eyes.
@@ -289,10 +290,10 @@ export default function AppleIPhoneDuoCreaseBlog() {
           Pricing, Pre-Orders, and the Klarna Leasing Strategy
         </h2>
         <p>
-          The iPhone Duo opened for <strong>pre-orders on Friday, October 16, 2026</strong>, with the official worldwide retail launch slated for <strong>Friday, October 23, 2026</strong>. 
+          The iPhone Duo opened for <strong>pre-orders on Friday, October 16, 2026</strong>, with the official worldwide retail launch slated for <strong>Friday, October 23, 2026</strong>.
         </p>
         <p>
-          At an entry price of <strong>$1,999</strong>, it represents Apple’s most expensive consumer iPhone ever. However, Apple is aggressively cushioning the upfront sticker shock through its newly minted financial programs. 
+          At an entry price of <strong>$1,999</strong>, it represents Apple’s most expensive consumer iPhone ever. However, Apple is aggressively cushioning the upfront sticker shock through its newly minted financial programs.
         </p>
         <p>
           As detailed in our recent deep dive on the <Link href="/blog/apple-upgrade-klarna-iphone-leasing-2026" className="text-blue-600 hover:underline">Apple Upgrade partnership with Klarna</Link>, U.S. customers can lease flagship Apple hardware with zero down payment, soft credit checks, and flexible 12-to-24 month return-or-upgrade cycles. For users intimidated by a $2,000 upfront commitment, device leasing provides a low-risk gateway into Apple’s foldable ecosystem.

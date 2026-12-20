@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/top-ai-coding-tools-2026/',
   title: "Top AI Coding Tools for 2026: The Ultimate Fact-Checked Guide for Developers",
   description: "A complete, fact-checked ranking of the best AI coding tools in 2026 — including Claude Code, Cursor AI, GitHub Copilot, ChatGPT, Gemini, Bolt.new, Replit AI, and Windsurf. Verified stats, winning combos, and expert picks for US developers.",
   image: "/blog/top-ai-coding-tools-2026/ai_coding_tools_2026_hero.webp",

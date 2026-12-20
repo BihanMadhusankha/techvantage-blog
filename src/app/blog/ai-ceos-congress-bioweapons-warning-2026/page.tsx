@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/ai-ceos-congress-bioweapons-warning-2026/',
   title: "AI CEOs Warn Congress: The Rising Threat of AI-Generated Bioweapons",
   description: "CEOs of OpenAI, Anthropic, and Microsoft sign a historic letter urging Congress to mandate synthetic DNA and RNA screening to prevent AI from helping create bioweapons.",
   image: "/blog/ai-ceos-congress-bioweapons-warning-2026/header.webp",

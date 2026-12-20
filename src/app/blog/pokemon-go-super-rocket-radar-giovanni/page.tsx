@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/pokemon-go-super-rocket-radar-giovanni/',
   title: "How to Get the Super Rocket Radar to Face Giovanni in Pokémon GO",
   description: "Learn the new and only way to obtain the Super Rocket Radar and face Team GO Rocket Boss Giovanni in Pokémon GO. Complete the Steeled Resolve GO Pass before the deadline.",
   image: "/blog/pokemon-go-super-rocket-radar-giovanni/giovanni_showdown.webp",

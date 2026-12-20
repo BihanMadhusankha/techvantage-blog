@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-quantum-vulnerabilities-cryptocurrency-2026/',
   title: "Safeguarding Crypto in 2026: Google's Zero-Knowledge Approach to Quantum Vulnerabilities",
   description: "Inside Google's latest whitepaper on elliptic curve cryptography (ECDLP-256) vulnerabilities, the 2029 Post-Quantum Cryptography transition timeline, and why Zero-Knowledge Proofs are the future of responsible disclosure.",
   image: "/blog/quantum-crypto-hero.png",

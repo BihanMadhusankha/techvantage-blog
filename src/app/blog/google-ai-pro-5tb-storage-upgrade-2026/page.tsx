@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-ai-pro-5tb-storage-upgrade-2026/',
   title: "Google AI Pro Now Includes 5TB Storage: Everything You Need to Know",
   description: "Google quietly upgraded its $19.99/month AI Pro plan from 2TB to 5TB of shared storage at no extra cost. We break down what changed, who benefits most, and how it stacks up against iCloud and Microsoft 365.",
   image: "/blog/google-ai-pro-5tb-hero.webp",

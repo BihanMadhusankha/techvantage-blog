@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/iphone-18-pro-pricing-features/',
   title: "iPhone 18 Pro to Feature 'Aggressive' Pricing Despite RAM Crisis",
   description: "Apple's upcoming iPhone 18 Pro is rumored to maintain aggressive starting prices despite global RAM shortages. Discover the leaked features, 2nm A20 chip, and new Dark Cherry color.",
   image: "/blog/iphone-18-pro-pricing-features/iphone_18_hero.webp",

@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-ios-26-4-1-stolen-device-protection/',
   title: "iOS 26.4.1 Update Automatically Enables Stolen Device Protection",
   description: "Apple's latest iOS 26.4.1 update goes beyond minor bug fixes by automatically enabling Stolen Device Protection on compatible iPhones. Here is what you need to know to secure your device.",
   image: "/blog/apple-ios-26-4-1-stolen-device-protection/ios_26_4_1_security_1.webp",

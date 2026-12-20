@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-iphone-18-pro-design-leak-2026/',
   title: "Apple iPhone 18 Pro: Nano Island Leak Signals Biggest Display Redesign in Years",
   description: "The iPhone 18 Pro is set to debut a dramatically smaller Dynamic Island — now leaked as 'Nano Island.' We break down every credible leak, what it means for Face ID, and the iPhone Fold impact.",
   image: "/blog/iphone-18-pro-nano-island-hero.webp",
@@ -121,7 +122,7 @@ export default function IPhone18ProDesignLeakPage() {
         </p>
         <p>
           For consumers, this means more usable screen real estate right at the top — a prime zone for status indicators and notification content. For Apple&apos;s engineering team, it implies a massive internal redesign of how{' '}
-          <Link href="/blog/apple-face-id-explained">Face ID sensors</Link> are packed into the device.
+          <Link href="/blog/iphone-18-pro-pricing-features">Face ID sensors</Link> are packed into the device.
         </p>
 
         <h2 className="text-4xl mt-16 mb-8 text-neutral-900 dark:text-neutral-50">What a Smaller Dynamic Island Actually Requires</h2>
@@ -220,7 +221,7 @@ export default function IPhone18ProDesignLeakPage() {
         <h3 className="text-3xl mt-12 mb-6">iPhone Fold: Touch ID Makes a Surprise Return</h3>
         <p>
           The more dramatic news comes from{' '}
-          <Link href="/blog/bloomberg-iphone-fold-touch-id">Bloomberg&apos;s Mark Gurman</Link>, who reported that the iPhone Fold — Apple&apos;s highly anticipated first folding phone — will <strong>not feature Face ID at all</strong>. Instead, it will revert to <strong>Touch ID</strong> embedded in the power button.
+          <Link href="/blog/foldable-iphone-ultra-liquid-metal-hinge-2026">Bloomberg&apos;s Mark Gurman</Link>, who reported that the iPhone Fold — Apple&apos;s highly anticipated first folding phone — will <strong>not feature Face ID at all</strong>. Instead, it will revert to <strong>Touch ID</strong> embedded in the power button.
         </p>
         <p>
           The reasoning is structural: the Face ID sensor array (dot projector, IR camera, flood illuminator) is thick, and the iPhone Fold must achieve an industry-competitive thin profile when unfolded and an acceptable thickness when folded. Fitting the entire Face ID module into the device&apos;s hinge-adjacent bezel is reportedly impossible without compromising on the thinness goals Apple has set.

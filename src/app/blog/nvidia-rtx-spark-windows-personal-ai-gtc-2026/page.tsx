@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/nvidia-rtx-spark-windows-personal-ai-gtc-2026/',
   title: "NVIDIA RTX Spark & Microsoft Reinvent the Windows PC for Personal AI Agents",
   description: "NVIDIA and Microsoft unveil RTX Spark at GTC Taipei — a 1-petaflop superchip with 128GB unified memory, OpenShell agent security, Adobe 2x performance boost, 120B local LLMs, and 1440p gaming. Full fact-checked breakdown for US buyers.",
   image: "/blog/nvidia-rtx-spark-windows-personal-ai-gtc-2026/rtx_spark_gtc_hero.webp",

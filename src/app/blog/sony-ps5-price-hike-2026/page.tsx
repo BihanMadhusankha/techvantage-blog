@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/sony-ps5-price-hike-2026/',
   title: "Sony PS5 Price Hike 2026: Why Prices are Skyrocketing and How to Save $150 Before April 2nd",
   description: "Official Sony PS5 family price increase effective April 2, 2026. Learn about the RAMeggedon factor and how to secure your console at the old price.",
   image: "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&q=80&w=1200",

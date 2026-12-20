@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/spacex-xai-grok-us-government-adoption-analysis/',
   title: "Grok Falls Flat in Washington: SpaceX's $1.75T AI Valuation Undercut",
   description: "Exclusive Reuters data reveals xAI's Grok chatbot sees near-zero adoption in the U.S. government, casting doubt on SpaceX's ambitious $1.75 trillion IPO story.",
   image: "/blog/spacex-xai-grok-us-government-adoption-analysis/grok_government_fail_hero.webp",
@@ -346,17 +347,17 @@ export default function GrokGovernmentAdoptionPage() {
               Claude Opus 4.7: The New Standard for Agentic Reasoning
             </h4>
           </Link>
-          <Link href="/blog/deploy-first-autonomous-ai-agent-2026" className="group relative">
+          <Link href="/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026" className="group relative">
             <div className="relative aspect-[16/10] mb-6 overflow-hidden rounded-2xl bg-neutral-100 shadow-md">
               <Image 
-                src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" 
-                alt="Autonomous AI Agent Guide"
+                src="/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026/grok_4_5_hero.webp" 
+                alt="SpaceXAI Grok 4.5 Benchmarks and Pricing"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
             </div>
             <h4 className="text-xl font-bold group-hover:text-purple-600 transition-colors leading-snug">
-              How to Build and Deploy Your First Autonomous AI Agent in 2026
+              SpaceXAI Launches Grok 4.5: Benchmarks, Token Efficiency &amp; Pricing
             </h4>
           </Link>
         </div>

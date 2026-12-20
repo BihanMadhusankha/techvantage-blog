@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/anthropic-mythos-ai-hacking/',
   title: "How Dangerous Is Anthropic's Mythos AI? The Future of Hacking",
   description: "Anthropic's new Mythos Preview model showcases terrifying capabilities in automated software vulnerability scanning. We explore the profound implications for cybersecurity and beyond.",
   image: "/blog/anthropic-mythos-ai-hacking/anthropic_mythos_ai.webp",

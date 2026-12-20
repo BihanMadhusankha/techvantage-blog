@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/galaxy-z-fold-8-599-deal-2026/',
   title: 'Samsung Galaxy Z Fold 8 $599 Deal – Fact‑Checked Review',
   description: 'Get the Samsung Galaxy Z Fold 8 for $599 with promo code PAYPAL100. We break down the pricing, trade‑in discount, and why this is the best US deal right now.',
   image: '/blog/galaxy-z-fold-8-599-deal-2026/hero.webp',

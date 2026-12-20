@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-maps-android-auto-upgrade-2026/',
   title: "Google Maps' Biggest Android Auto Upgrade Is Reaching More Users — Immersive Navigation & Live Speedometer",
   description: "Google Maps is rolling out Immersive Navigation and a built-in live speedometer to Android Auto users on stable builds. Full fact-checked breakdown of what's new, how it works, and when you'll get it.",
   image: "/blog/google-maps-android-auto-upgrade-2026/hero.webp",

@@ -1,13 +1,23 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Redirect non-www to www (Fixes 403 on non-www)
-  RewriteCond %{HTTP_HOST} ^techvantage\.blog [NC]
+  # Single-hop canonical redirect: force HTTPS + www
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} !^www\.techvantage\.blog$ [NC]
   RewriteRule ^(.*)$ https://www.techvantage.blog/$1 [L,R=301]
+
+  # 301 Redirects for removed legacy placeholder & broken slugs (resolves GSC 404s)
+  RewriteRule ^blog/deploy-first-autonomous-ai-agent-2026/?$ /blog/top-ai-coding-tools-2026/ [L,R=301]
+  RewriteRule ^blog/edge-ai-home-automation-guide/?$ /category/hardware/ [L,R=301]
+  RewriteRule ^blog/hybrid-quantum-algorithm-tutorial/?$ /blog/quantum-computing-white-house-trump-2026/ [L,R=301]
+  RewriteRule ^blog/ai-native-coding-architectural-design/?$ /blog/top-ai-coding-tools-2026/ [L,R=301]
+  RewriteRule ^blog/diy-sodium-ion-energy-storage-guide/?$ /category/hardware/ [L,R=301]
+  RewriteRule ^blog/apple-face-id-explained/?$ /blog/iphone-18-pro-pricing-features/ [L,R=301]
+  RewriteRule ^blog/bloomberg-iphone-fold-touch-id/?$ /blog/foldable-iphone-ultra-liquid-metal-hinge-2026/ [L,R=301]
 
   # Redirect if ending in .html to remove the .html extension
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html\ HTTP
-  RewriteRule ^(.*)\.html$ /$1 [R=301,L]
+  RewriteRule ^(.*)\.html$ /$1/ [R=301,L]
 
   # If the requested URI doesn't end in .html, and there is no such directory...
   RewriteCond %{REQUEST_URI} !\.html$
@@ -60,6 +70,11 @@ Options -Indexes
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 
+  # Service worker cleanup file must never be aggressively cached
+  <FilesMatch "^sw\.js$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+
   # HTML — revalidate
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=3600, must-revalidate"
@@ -80,4 +95,3 @@ Options -Indexes
   AddOutputFilterByType DEFLATE application/json application/xml
   AddOutputFilterByType DEFLATE font/woff font/woff2 image/svg+xml
 </IfModule>
-

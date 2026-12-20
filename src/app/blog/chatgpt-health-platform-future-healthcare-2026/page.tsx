@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/chatgpt-health-platform-future-healthcare-2026/',
   title: "ChatGPT's Health Launch Is Foreshadowing The Future Of Healthcare — Full Fact-Checked Breakdown",
   description: "OpenAI launched the Health platform in ChatGPT for US users on July 23, 2026. Connect Apple Health, medical records, and lab results for personalized AI health insights. Full fact-checked analysis of what it means for 300 million weekly users.",
   image: "/blog/chatgpt-health-platform-future-healthcare-2026/hero.webp",

@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-upgrade-klarna-iphone-leasing-2026/',
   title: "Apple & Klarna Launch 'Apple Upgrade': Lease an iPhone from $17.99/Mo — Fact-Checked Breakdown",
   description: "Apple partners with Klarna to launch 'Apple Upgrade' in the U.S. Lease an iPhone starting at $17.99/mo, plus Macs, iPads, and Apple Watches. Full fact-checked breakdown of credit checks, pricing tiers, replacement cycles, and carrier impact.",
   image: "/blog/apple-upgrade-klarna-iphone-leasing-2026/hero.webp",

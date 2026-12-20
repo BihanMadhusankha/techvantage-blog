@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   description: 'The premier destination for 2026 tech trends, AI agent deployment, and next-gen hardware guides.',
   url: 'https://www.techvantage.blog', // Updated to match GSC configuration
 
-  ogImage: '/og-image.png',
+  ogImage: '/hero/tech_hero_banner.webp',
   links: {
     twitter: 'https://twitter.com/techvantage',
     github: 'https://github.com/techvantage',
@@ -18,22 +18,38 @@ export function constructMetadata({
   image = SITE_CONFIG.ogImage,
   icons = '/icon.png',
   noIndex = false,
+  path,
 }: {
   title?: string;
   description?: string;
   image?: string;
   icons?: string;
   noIndex?: boolean;
+  path?: string;
 } = {}): Metadata {
+  const normalizedPath = path
+    ? path === '/'
+      ? '/'
+      : `/${path.replace(/^\/+|\/+$/g, '')}/`
+    : undefined;
+
   return {
     title: {
       default: title,
       template: `%s | ${SITE_CONFIG.name}`,
     },
     description,
+    ...(normalizedPath && {
+      alternates: {
+        canonical: normalizedPath,
+      },
+    }),
     openGraph: {
       title,
       description,
+      ...(normalizedPath && {
+        url: `${SITE_CONFIG.url}${normalizedPath}`,
+      }),
       images: [
         {
           url: image,
@@ -248,7 +264,7 @@ export function generateHowToSchema({
           text: step.text,
         },
       ],
-      url: `${SITE_CONFIG.url}/blog#step${index + 1}`,
+      url: `${SITE_CONFIG.url}/blog/#step${index + 1}`,
       ...(step.image && { image: step.image }),
     })),
   };

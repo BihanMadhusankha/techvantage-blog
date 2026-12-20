@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/quantum-computing-white-house-trump-2026/',
   title: "Why Quantum Computing May Be the White House's Next AI — Trump's $1.3T Bet Explained",
   description: "President Trump signed Executive Order 14413 on June 22, 2026, directing a whole-of-government quantum computing push. A full fact-checked breakdown of what quantum computers actually do, why China holds 60% of global patents, what IBM's roadmap says about 2029, and whether this is real science or the next AI hype cycle.",
   image: "/blog/quantum-computing-white-house-trump-2026/quantum_hero.webp",
@@ -479,7 +480,7 @@ export default function QuantumWhiteHouseTrumpPage() {
           <Link href="/blog/us-uk-quantum-supply-chain-security-2026" className="group relative">
             <div className="relative aspect-[16/10] mb-4 overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800 shadow-md">
               <Image
-                src="/blog/us-uk-quantum-supply-chain-security-2026/quantum_supply_chain_hero.webp"
+                src="/blog/quantum-supply-chain-hero.webp"
                 alt="US UK Quantum Supply Chain Security 2026"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -493,7 +494,7 @@ export default function QuantumWhiteHouseTrumpPage() {
           <Link href="/blog/google-quantum-vulnerabilities-cryptocurrency-2026" className="group relative">
             <div className="relative aspect-[16/10] mb-4 overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800 shadow-md">
               <Image
-                src="/blog/google-quantum-vulnerabilities-cryptocurrency-2026/quantum_crypto_threat_hero.webp"
+                src="/blog/quantum-crypto-hero.png"
                 alt="Google Quantum Cryptography Threat 2026"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"

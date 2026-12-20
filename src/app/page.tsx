@@ -4,14 +4,18 @@ import { Hero } from '@/components/home/Hero';
 import { Sidebar } from '@/components/home/Sidebar';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 import { POSTS } from '@/lib/posts';
-import { generateOrganizationSchema } from '@/lib/seo';
+import { constructMetadata, generateOrganizationSchema } from '@/lib/seo';
+
+export const metadata = constructMetadata({
+  path: '/',
+});
 
 export default function HomePage() {
   const organizationSchema = generateOrganizationSchema();
 
   const latestPosts = [...POSTS]
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-    .slice(0, 5);
+    .slice(0, 10);
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -21,7 +25,6 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
       />
 
-      {/* 1. මේක තමයි ප්‍රධානම තැන. Hero එක ඇතුළේ තියෙන Image එකට 'priority' තියෙන්නම ඕනේ */}
       <Hero />
 
       <section className="container mx-auto px-4 py-12 md:px-6 lg:px-8">
@@ -30,14 +33,26 @@ export default function HomePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Main Content: Blog Feed */}
           <div suppressHydrationWarning className="lg:col-span-8 space-y-12">
-            <h2 className="text-2xl font-bold border-b pb-4 uppercase tracking-widest text-neutral-500">
-              Latest Tech News &amp; Guides
-            </h2>
+            <div className="flex items-center justify-between border-b pb-4">
+              <h2 className="text-2xl font-bold uppercase tracking-widest text-neutral-500">
+                Latest Tech News &amp; Guides
+              </h2>
+              <Link
+                href="/blog"
+                className="text-sm font-bold text-blue-600 hover:underline shrink-0"
+              >
+                All Articles →
+              </Link>
+            </div>
 
             <div suppressHydrationWarning className="grid gap-12">
               {latestPosts.map((post, index) => (
                 <article suppressHydrationWarning key={post.id} className="grid grid-cols-1 md:grid-cols-5 gap-6 group">
-                  <div suppressHydrationWarning className="md:col-span-2 relative aspect-[16/10] overflow-hidden rounded-lg bg-neutral-100">
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    suppressHydrationWarning
+                    className="md:col-span-2 relative aspect-[16/10] overflow-hidden rounded-lg bg-neutral-100 block"
+                  >
                     <Image
                       src={post.image.startsWith('/') ? post.image : `${post.image.split('?')[0]}?auto=format&fit=crop&q=75&w=800`}
                       alt={post.title}
@@ -47,11 +62,14 @@ export default function HomePage() {
                       loading={index === 0 ? undefined : 'lazy'}
                       className="object-cover transition-transform duration-500 group-hover:scale-105 will-change-transform"
                     />
-                  </div>
+                  </Link>
                   <div suppressHydrationWarning className="md:col-span-3 flex flex-col justify-center">
-                    <span className="text-xs font-bold text-blue-700 dark:text-blue-400 uppercase tracking-widest mb-2">
+                    <Link
+                      href={`/category/${post.category.toLowerCase()}`}
+                      className="text-xs font-bold text-blue-700 dark:text-blue-400 uppercase tracking-widest mb-2 w-fit hover:underline"
+                    >
                       {post.category}
-                    </span>
+                    </Link>
                     <Link href={`/blog/${post.slug}`}>
                       <h3 className="text-2xl font-bold mb-3 group-hover:text-blue-600 transition-colors leading-tight text-neutral-900 dark:text-white">
                         {post.title}
@@ -68,6 +86,15 @@ export default function HomePage() {
                   </div>
                 </article>
               ))}
+            </div>
+
+            <div className="pt-4 text-center">
+              <Link
+                href="/blog"
+                className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-0.5"
+              >
+                Browse All {POSTS.length} Articles →
+              </Link>
             </div>
 
             <AdPlaceholder type="content" description="In-Feed Advertisement" />

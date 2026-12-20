@@ -7,6 +7,13 @@ interface CategoryPageProps {
   params: Promise<{ slug: string }>;
 }
 
+const CATEGORY_LABELS: Record<string, string> = {
+  ai: 'Artificial Intelligence',
+  software: 'Software',
+  hardware: 'Hardware',
+  tutorials: 'Tutorials & Guides',
+};
+
 export async function generateStaticParams() {
   const categories = ['software', 'hardware', 'ai', 'tutorials'];
   return categories.map((slug) => ({
@@ -16,19 +23,22 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: CategoryPageProps) {
   const { slug } = await params;
-  const categoryName = slug.charAt(0).toUpperCase() + slug.slice(1);
+  const categoryName =
+    CATEGORY_LABELS[slug.toLowerCase()] ?? slug.charAt(0).toUpperCase() + slug.slice(1);
   return constructMetadata({
     title: `${categoryName} Tech Guides`,
-    description: `Explore the latest ${categoryName} tech trends and tutorials for 2026.`,
+    description: `Explore the latest ${categoryName} tech trends, fact-checked breakdowns, and tutorials on TechVantage.`,
+    path: `/category/${slug.toLowerCase()}/`,
   });
 }
 
 export default async function CategoryPage({ params }: CategoryPageProps) {
   const { slug } = await params;
-  const categoryName = slug.charAt(0).toUpperCase() + slug.slice(1);
+  const categoryName =
+    CATEGORY_LABELS[slug.toLowerCase()] ?? slug.charAt(0).toUpperCase() + slug.slice(1);
   const filteredPosts = POSTS.filter(
     (post) => post.category.toLowerCase() === slug.toLowerCase()
-  );
+  ).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
   return (
     <div className="container mx-auto px-4 py-12 md:px-6 lg:px-8">
@@ -43,18 +53,21 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
       {filteredPosts.length > 0 ? (
         <div className="grid gap-12 lg:grid-cols-2">
-          {filteredPosts.map((post) => (
+          {filteredPosts.map((post, index) => (
             <article key={post.id} className="grid grid-cols-1 md:grid-cols-2 gap-6 group">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-lg bg-neutral-100">
-                <Image 
-                  src={post.image.startsWith('/') ? post.image : `${post.image.split('?')[0]}?auto=format&fit=crop&q=75&w=800`} 
+              <Link
+                href={`/blog/${post.slug}`}
+                className="relative aspect-[16/10] overflow-hidden rounded-lg bg-neutral-100 block"
+              >
+                <Image
+                  src={post.image.startsWith('/') ? post.image : `${post.image.split('?')[0]}?auto=format&fit=crop&q=75&w=800`}
                   alt={post.title}
                   fill
-                  priority={filteredPosts.indexOf(post) === 0}
+                  priority={index === 0}
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-              </div>
+              </Link>
               <div className="flex flex-col justify-center">
                 <Link href={`/blog/${post.slug}`}>
                   <h2 className="text-xl font-bold mb-3 group-hover:text-blue-600 transition-colors leading-tight">
@@ -65,7 +78,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   {post.description}
                 </p>
                 <div className="flex items-center text-xs text-neutral-400">
-                  <span>{post.date}</span>
+                  <time dateTime={post.date}>{post.date}</time>
                 </div>
               </div>
             </article>

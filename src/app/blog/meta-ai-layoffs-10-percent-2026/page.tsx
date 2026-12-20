@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/meta-ai-layoffs-10-percent-2026/',
   title: "Meta to Cut 10% of Workforce in Massive A.I. Pivot",
   description: "Meta announces layoffs affecting 8,000 employees and closes 6,000 open roles as the tech giant heavily invests in artificial intelligence and automation.",
   image: "/blog/meta-ai-layoffs-10-percent-2026/meta_ai_layoffs_1.webp",
@@ -151,7 +152,7 @@ export default function MetaAILayoffsPage() {
         </p>
 
         <p>
-          This restructuring reflects a broader belief among Silicon Valley leadership: the workforce of tomorrow will not just use AI tools; it will be composed largely of them. From autonomous <Link href="/blog/deploy-first-autonomous-ai-agent-2026">AI agents</Link> to design assistants like <Link href="/blog/claude-design-anthropic-labs-launch">Claude Design</Link>, the threshold for human intervention in software development and operations is rapidly rising.
+          This restructuring reflects a broader belief among Silicon Valley leadership: the workforce of tomorrow will not just use AI tools; it will be composed largely of them. From autonomous <Link href="/blog/top-ai-coding-tools-2026">AI coding tools</Link> to design assistants like <Link href="/blog/claude-design-anthropic-labs-launch">Claude Design</Link>, the threshold for human intervention in software development and operations is rapidly rising.
         </p>
 
         <h2 className="text-3xl md:text-4xl mt-16 mb-8 text-neutral-900 dark:text-neutral-50">An Industry-Wide Paradigm Shift</h2>

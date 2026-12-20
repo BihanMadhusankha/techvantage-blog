@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-gemini-personalized-ai-android-auto-car-2026/',
   title: "Google's Personalized Gemini AI Is Heading to Your Car: Full Fact-Checked Breakdown",
   description: "Google is rolling out 'Personal Intelligence with Gemini' to Android Auto and Google Built-in vehicles. Discover how cross-app intelligence connects Gmail, Calendar, Maps, and Photos while you drive.",
   image: "/blog/google-gemini-personalized-ai-android-auto-car-2026/gemini_car_hero.webp",

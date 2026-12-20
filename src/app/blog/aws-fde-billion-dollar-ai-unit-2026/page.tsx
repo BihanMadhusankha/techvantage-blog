@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/aws-fde-billion-dollar-ai-unit-2026/',
   title: "AWS Invests $1 Billion in Forward Deployed Engineering Unit to Embed AI Engineers With Customers",
   description: "Amazon Web Services launches a $1 billion Forward Deployed Engineering (FDE) division — seeding thousands of engineers directly inside customer businesses. A fact-checked breakdown of the '45-45-45' framework, early adopters like NBA & NFL, and how AWS competes with OpenAI and Anthropic's own FDE companies.",
   image: "/blog/aws-fde-billion-dollar-ai-unit-2026/aws_fde_hero.webp",
@@ -489,7 +490,7 @@ export default function AWSFDEBillionPage() {
           <Link href="/blog/anthropic-amazon-compute-5gw" className="group relative">
             <div className="relative aspect-[16/10] mb-4 overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800 shadow-md">
               <Image
-                src="/blog/anthropic-amazon-compute-5gw/anthropic_amazon_compute_hero.webp"
+                src="/blog/anthropic-amazon-hero.webp"
                 alt="Anthropic Amazon Compute Partnership"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"

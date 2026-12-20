@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/nvidia-rtx-spark-ai-pc-computex-2026/',
   title: "Nvidia RTX Spark: The AI Superchip That Could Reinvent the $200B PC Market",
   description: "Nvidia unveiled the RTX Spark superchip at Computex 2026, a 1-petaflop ARM-based AI PC platform backed by Dell, HP, Microsoft Surface, and more. A full fact-checked breakdown of every claim, spec, and market ambition behind Jensen Huang's boldest PC bet yet.",
   image: "/blog/nvidia-rtx-spark-ai-pc-computex-2026/nvidia_rtx_spark_hero.webp",

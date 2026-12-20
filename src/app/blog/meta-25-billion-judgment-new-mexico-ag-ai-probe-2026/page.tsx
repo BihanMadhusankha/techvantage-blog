@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/meta-25-billion-judgment-new-mexico-ag-ai-probe-2026/',
   title: "Meta Hit With Historic $25B Privacy Judgment as New Mexico AG Puts Frontier AI on Notice",
   description: "A New Mexico judge ordered Meta to pay $25 billion over 43 million consumer privacy violations from Cambridge Analytica. Meanwhile, AG Raúl Torrez opens a probe into OpenAI and Anthropic 'loss of control' events.",
   image: "/blog/meta-25-billion-judgment-new-mexico-ag-ai-probe-2026/meta_25b_verdict_hero.webp",

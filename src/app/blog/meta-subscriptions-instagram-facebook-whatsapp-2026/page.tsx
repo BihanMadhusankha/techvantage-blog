@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/meta-subscriptions-instagram-facebook-whatsapp-2026/',
   title: "Meta Launches Instagram, Facebook & WhatsApp Plus Subscriptions — Everything You Need to Know",
   description: "Meta is rolling out Instagram Plus ($3.99/mo), Facebook Plus ($3.99/mo), and WhatsApp Plus ($2.99/mo) globally, while testing Meta One AI plans up to $19.99/mo. Full fact-checked breakdown of every plan, feature, and pricing tier.",
   image: "/blog/meta-subscriptions-instagram-facebook-whatsapp-2026/meta_subscriptions_hero.webp",

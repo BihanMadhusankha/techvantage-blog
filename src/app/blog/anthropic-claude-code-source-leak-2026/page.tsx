@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/anthropic-claude-code-source-leak-2026/',
   title: "Anthropic Claude Code Source Leak: Kairos Daemon, Buddy Pet & Secret AI Roadmap Revealed",
   description: "A packaging error exposed 512,000 lines of Claude Code's source — and the hidden features inside reveal Anthropic's most ambitious plans yet. Kairos, AutoDream, Undercover Mode, and a tiny ASCII pet named Buddy.",
   image: "/blog/claude-code-leak-hero.webp",

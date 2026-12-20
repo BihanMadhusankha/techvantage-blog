@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-watch-series-13-redesign-new-band-2027/',
   title: "Apple Watch Series 13 Redesign in 2027: New Magnetic Band System, 8-Sensor Ring & HMO Display — Full Fact-Check",
   description: "A major Apple Watch redesign is coming in 2027 with a new incompatible band system, 8-sensor health ring, and HMO OLED display. Leaked by Instant Digital on Weibo — all claims fact-checked against Bloomberg, DigiTimes, and MacRumors.",
   image: '/blog/apple-watch-series-13-redesign-new-band-2027/apple_watch_series13_redesign_hero.webp',

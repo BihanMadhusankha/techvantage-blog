@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/anthropic-amazon-compute-5gw/',
   title: "Anthropic & Amazon Announce Massive 5 Gigawatt Compute Expansion",
   description: "Anthropic signs a multi-year deal committing over $100 billion to secure up to 5GW of Amazon Trainium2 and Trainium3 capacity for Claude AI deployment.",
   image: "/blog/anthropic-amazon-hero.webp",

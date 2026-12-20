@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/meta-quest-peak-summer-sale-2026-best-vr-deals/',
   title: "Meta Quest Peak Summer Sale 2026: Best VR Game Deals Up to 80% Off — Full Breakdown",
   description: "Meta Horizon Store's Peak Summer Sale runs until July 5, 2026 at 11:59pm PT. Ghost Signal for $1.99, Dungeons of Eternity for $14.99, Walking Dead bundles and more. Every standout deal, fact-checked and ranked.",
   image: '/blog/meta-quest-peak-summer-sale-2026-best-vr-deals/meta_quest_summer_sale_hero.webp',

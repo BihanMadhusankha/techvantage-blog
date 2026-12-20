@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/meta-muse-spark-ai-model-2026/',
   title: "Meta Releases Muse Spark: Zuckerberg's Multi-Billion Dollar AI Bet Examined",
   description: "Meta has launched Muse Spark, a closed, purpose-built AI model designed to supercharge Facebook, Instagram, and Threads, featuring an advanced Shopping Mode and expert-trained health advice.",
   image: "/blog/meta-muse-spark-hero.webp",

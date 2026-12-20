@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-cosmo-ai-assistant-app/',
   title: "Google COSMO: The Accidental Leak of Android's Next-Gen AI Assistant",
   description: "Google briefly leaked 'COSMO', an experimental AI assistant powered by Gemini Nano on the Play Store. Here is everything we know about its offline capabilities, browser automation, and deep research skills.",
   image: "/blog/google-cosmo-ai-assistant-app/cosmo_app_hero.webp",

@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/gemma-4-12b-encoder-free-multimodal-2026/',
   title: "Gemma 4 12B: Google's Encoder-Free Multimodal AI Model That Runs on Your Laptop",
   description: "Google DeepMind launches Gemma 4 12B — an encoder-free, unified multimodal AI with native audio & vision inputs, benchmark performance near the 26B MoE, and only 16GB VRAM needed. Full fact-checked breakdown for developers.",
   image: "/blog/gemma-4-12b-encoder-free-multimodal-2026/gemma_4_12b_hero.webp",

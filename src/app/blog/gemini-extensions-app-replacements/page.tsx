@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/gemini-extensions-app-replacements/',
   title: "I Found a Gemini Feature So Good, I Deleted a Bunch of Apps",
   description: "How Google Gemini Extensions evolved from simple party tricks to a powerful centralized hub that completely replaced standalone productivity and travel apps on my phone.",
   image: "/blog/gemini-extensions-hero.webp",

@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026/',
   title: "SpaceXAI Grok 4.5 Released: Benchmarks, 4.2x Token Efficiency, and Pricing",
   description: "SpaceXAI has officially launched Grok 4.5. Explore its coding performance on DeepSWE 1.0, SWE Bench Pro, its 80 TPS speeds, and competitive $2/$6 pricing details.",
   image: "/blog/spacexai-grok-4-5-release-benchmarks-pricing-2026/grok_4_5_hero.webp",

@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/nintendo-switch-2-price-increase/',
   title: "Nintendo Switch 2 Price Increase: Why It's Happening and What to Expect",
   description: "Nintendo announces a global price hike for the Switch 2, blaming AI demand and component costs. Learn how this affects the US and global gaming market.",
   image: "/blog/nintendo-switch-2-price-increase/nintendo_switch_2_hero.webp",

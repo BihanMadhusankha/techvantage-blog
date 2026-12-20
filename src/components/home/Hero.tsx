@@ -62,7 +62,7 @@ export function Hero() {
                   </div>
                 ))}
               </div>
-              <p>Trusted by 50,000+ engineers weekly.</p>
+              <p>Fact-checked AI, hardware &amp; software analysis for developers and readers.</p>
             </div>
           </div>
           

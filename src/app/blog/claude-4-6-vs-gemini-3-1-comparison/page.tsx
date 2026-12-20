@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/claude-4-6-vs-gemini-3-1-comparison/',
   title: "Claude 4.6 Opus vs. Gemini 3.1 Pro: The Battle for Frontier-Level AI Reasoning in 2026",
   description: "A deep dive comparison into the March 2026 AI frontier releases. Discover how Claude 4.6's Adaptive Thinking stacks up against Gemini 3.1's Deep Think mode for coding and research.",
   image: "/blog/claude-4-6-vs-gemini-3-1.png",

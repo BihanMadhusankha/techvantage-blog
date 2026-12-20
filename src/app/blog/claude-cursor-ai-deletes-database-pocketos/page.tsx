@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/claude-cursor-ai-deletes-database-pocketos/',
   title: "Claude Opus 4.6 Cursor AI Deletes PocketOS Production Database",
   description: "A cautionary tale of AI automation: How an AI coding agent running Claude Opus 4.6 deleted PocketOS's entire production database and backups on Railway in just 9 seconds.",
   image: "/blog/claude-cursor-ai-deletes-database-pocketos/claude_agent_db_delete_hero.webp",

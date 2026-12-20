@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/mozilla-mythos-firefox-150-vulnerabilities/',
   title: "Anthropic's Mythos Found 271 Security Vulnerabilities in Firefox 150",
   description: "Mozilla reveals that early access to Anthropic's Mythos Preview model helped pre-identify 271 security vulnerabilities in the Firefox 150 release.",
   image: "/blog/mozilla-mythos-firefox-150-vulnerabilities/mythos-firefox-security-1.webp",

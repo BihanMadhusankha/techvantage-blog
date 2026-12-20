@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from '@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/iphone-18-pro-dark-cherry-color-leak-2026/',
   title: "iPhone 18 Pro Dark Cherry Color Leak: SIM Tray Image Confirms Apple's 2026 Signature Finish",
   description: "Leaked SIM tray images from Ice Universe on Weibo reveal the iPhone 18 Pro Dark Cherry color (Pantone 6076). Full fact-checked breakdown of all four confirmed colors, the no-black confirmation, and what the foldable iPhone will look like.",
   image: '/blog/iphone-18-pro-dark-cherry-color-leak-2026/iphone18pro_dark_cherry_hero.webp',

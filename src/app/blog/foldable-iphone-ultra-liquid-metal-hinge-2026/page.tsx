@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/foldable-iphone-ultra-liquid-metal-hinge-2026/',
   title: "Apple's Foldable iPhone Ultra: Liquid Metal Hinge Confirmed — Everything We Know",
   description: "Leakers confirm Apple's foldable iPhone Ultra features a liquid metal hinge and has shipped prototypes to carriers. Full fact-checked breakdown of every spec, rumor, Apple's Liquidmetal history, and what a $2,000 foldable means for the US market.",
   image: "/blog/foldable-iphone-ultra-liquid-metal-hinge-2026/foldable_iphone_ultra_hero.webp",

@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/openai-chatgpt-images-2-codex-labs/',
   title: "OpenAI Unveils ChatGPT Images 2 & Scales Codex Labs for Enterprise",
   description: "OpenAI launches ChatGPT Images 2 with magazine-grade design capabilities and introduces Codex Labs to accelerate enterprise adoption.",
   image: "/blog/openai-chatgpt-images-2-codex-labs/chatgpt-images-2-hero.webp",

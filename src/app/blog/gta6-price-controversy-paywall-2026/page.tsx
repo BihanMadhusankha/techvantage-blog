@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/gta6-price-controversy-paywall-2026/',
   title: "GTA 6 Price Controversy: Why Fans Are Furious Over the $100 Paywall and 'Greedy' Rockstar Games",
   description: "Grand Theft Auto VI launches at $79.99 with massive content locked behind a $100 Ultimate Edition. Fact-checked breakdown of what's paywalled, the GTA+ auto-renew trap, and why 80% of gamers still plan to buy it.",
   image: "/blog/gta6-price-controversy-paywall-2026/gta6_hero_banner.webp",

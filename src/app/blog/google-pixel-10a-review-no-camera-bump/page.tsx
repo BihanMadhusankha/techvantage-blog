@@ -4,6 +4,7 @@ import { constructMetadata } from "@/lib/seo";
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/google-pixel-10a-review-no-camera-bump/',
   title: "Google Pixel 10a Review: The Flat Design King that Finally Dumps the Camera Bump",
   description: "The Google Pixel 10a completely ditches the camera bump for a clean, flat design. But with the recycled Tensor G4 and limited AI features, is the $499 price worth it?",
   image: "/blog/pixel-10a-flat-design.webp",

@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/microsoft-copilot-cowork-2026/',
   title: "Microsoft Copilot Cowork 2026: The Agentic Hail Mary for Market Dominance",
   description: "Dive deep into Microsoft Copilot Cowork 2026. Learn how multi-model AI architecture, the GPT-Claude Critique agent, and inference-time verification solve AI ROI.",
   image: "/blog/microsoft-copilot-cowork-critique-logic-2026.webp",

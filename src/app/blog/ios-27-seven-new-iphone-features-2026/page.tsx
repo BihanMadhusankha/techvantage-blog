@@ -4,6 +4,7 @@ import { constructMetadata, generateBlogPostSchema, generateFAQSchema } from "@/
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/ios-27-seven-new-iphone-features-2026/',
   title: "iOS 27: Seven New iPhone Features Coming Soon in 2026",
   description: "Apple is set to announce iOS 27 at WWDC 2026. Discover the seven biggest rumored features, including a standalone Siri AI chatbot, new Apple Photos tools, and visual intelligence upgrades.",
   image: "/blog/ios-27-seven-new-iphone-features-2026/ios_27_hero.webp",

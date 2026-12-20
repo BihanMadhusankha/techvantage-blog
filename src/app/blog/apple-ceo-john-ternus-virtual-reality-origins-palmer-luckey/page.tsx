@@ -5,6 +5,7 @@ import { POSTS } from '@/lib/posts';
 import { AdPlaceholder } from '@/components/ads/AdPlaceholder';
 
 export const metadata = constructMetadata({
+  path: '/blog/apple-ceo-john-ternus-virtual-reality-origins-palmer-luckey/',
   title: "Apple's New CEO John Ternus and His Forgotten 1998 VR Headset Origins",
   description: "Before AirPods and iPads, Apple's incoming CEO John Ternus was the lead mechanical engineer for the Virtual Research V8, a $50,000 VR headset from 1998. Palmer Luckey uncovers this fascinating tech relic.",
   image: "/blog/apple-ceo-john-ternus-virtual-reality-origins-palmer-luckey/vr_headset_retro_1.webp",
