@@ -93,9 +93,8 @@ Options -Indexes
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=3600, must-revalidate"
     Header append Vary "Accept"
-    Header append Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
-    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
-    Header append Link "</.well-known/mcp/server-card.json>; rel=\"service-meta\"; type=\"application/json\""
+    # Single-quoted: LiteSpeed sends \" escapes literally, which breaks the header
+    Header set Link '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="service-meta"; type="application/json"'
   </FilesMatch>
 
   # Markdown files — explicit UTF-8 text/markdown MIME type & Vary: Accept
@@ -103,7 +102,7 @@ Options -Indexes
     Header set Content-Type "text/markdown; charset=utf-8"
     Header set Cache-Control "public, max-age=3600, must-revalidate"
     Header append Vary "Accept"
-    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
+    Header set Link '</llms.txt>; rel="describedby"; type="text/markdown"'
   </FilesMatch>
 
   # llms.txt — UTF-8 text/markdown for LLM/agent discovery
