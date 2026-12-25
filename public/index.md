@@ -12,9 +12,14 @@
 - [Artificial Intelligence](https://www.techvantage.blog/category/ai/) (22 articles)
 - [Hardware](https://www.techvantage.blog/category/hardware/) (22 articles)
 - [Software](https://www.techvantage.blog/category/software/) (9 articles)
-- [Tutorials & Guides](https://www.techvantage.blog/category/tutorials/) (5 articles)
+- [Tutorials & Guides](https://www.techvantage.blog/category/tutorials/) (6 articles)
 
 ## Latest Articles
+
+### [How I Built a Photorealistic 3D Documentary of Sri Lanka's Kuttam Pokuna on a 6GB RTX 3050](https://www.techvantage.blog/blog/kuttam-pokuna-3d-blender-remotion-rtx-3050/)
+*Tutorials · 2026-12-25 · By Bihan Madhusankha*
+
+How I recreated Sri Lanka's 1,400-year-old Kuttam Pokuna in 100% code-driven 3D using Blender 5.3 Cycles OptiX, Python, and Remotion on a 6GB RTX 3050.
 
 ### [Meta Hit With Historic $25B Privacy Judgment as New Mexico AG Puts Frontier AI on Notice](https://www.techvantage.blog/blog/meta-25-billion-judgment-new-mexico-ag-ai-probe-2026/)
 *Software · 2026-10-22 · By Bihan Madhusankha*
@@ -60,11 +65,6 @@ Google Maps is rolling out Immersive Navigation and a built-in live speedometer 
 *AI · 2026-07-10 · By Bihan Madhusankha*
 
 SpaceXAI has officially launched Grok 4.5, optimized for complex reasoning, coding, and agentic tasks. Here is a full fact-checked breakdown of the benchmarks, pricing, and Cursor integrations.
-
-### [Sony's RX10 V Superzoom Arrives: 4K 120p Video, Deep Learning AF, and a $2,300 Price](https://www.techvantage.blog/blog/sony-rx10-v-superzoom-4k-120p-review-2026/)
-*Hardware · 2026-07-09 · By Bihan Madhusankha*
-
-Sony has officially unveiled the RX10 V, a superzoom compact camera with a 24-600mm ZEISS F2.4-4.0 lens, BIONZ XR processing with a dedicated AI unit, 4K 120p video capability, and a sleek revamped design.
 
 ## Editorial & Legal
 - [About Us](https://www.techvantage.blog/about/)

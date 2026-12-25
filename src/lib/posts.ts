@@ -12,6 +12,17 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    id: '64',
+    title: "How I Built a Photorealistic 3D Documentary of Sri Lanka's Kuttam Pokuna on a 6GB RTX 3050",
+    slug: 'kuttam-pokuna-3d-blender-remotion-rtx-3050',
+    description: "How I recreated Sri Lanka's 1,400-year-old Kuttam Pokuna in 100% code-driven 3D using Blender 5.3 Cycles OptiX, Python, and Remotion on a 6GB RTX 3050.",
+    category: 'Tutorials',
+    date: '2026-12-25',
+    image: '/blog/kuttam-pokuna-3d-blender-remotion-rtx-3050/hero.webp',
+    content: "Complete behind-the-scenes 3D engineering case study recreating Sri Lanka's 6th-century Kuttam Pokuna hydraulic system using Blender 5.3.1 Cycles OptiX, Python bpy world builders, Poly Haven CC0 scans, Earshot Foley, FFmpeg alpha encoding, and Remotion 4 on a local 6GB NVIDIA RTX 3050.",
+    author: 'Bihan Madhusankha',
+  },
+  {
     id: '61',
     title: "Meta Hit With Historic $25B Privacy Judgment as New Mexico AG Puts Frontier AI on Notice",
     slug: 'meta-25-billion-judgment-new-mexico-ag-ai-probe-2026',

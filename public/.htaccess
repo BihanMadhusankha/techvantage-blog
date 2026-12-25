@@ -71,6 +71,11 @@ Options -Indexes
   ExpiresByType text/html                     "access plus 1 hour"
   ExpiresByType text/markdown                 "access plus 1 hour"
 
+  # robots.txt & sitemap.xml — 1 hour
+  ExpiresByType text/plain                    "access plus 1 hour"
+  ExpiresByType text/xml                      "access plus 1 hour"
+  ExpiresByType application/xml               "access plus 1 hour"
+
   # Default fallback — 1 week
   ExpiresDefault                              "access plus 1 week"
 </IfModule>
@@ -103,6 +108,11 @@ Options -Indexes
     Header set Cache-Control "public, max-age=3600, must-revalidate"
     Header append Vary "Accept"
     Header set Link '</llms.txt>; rel="describedby"; type="text/markdown"'
+  </FilesMatch>
+
+  # Crawler files: short cache, or CDN copies outlive edits by the 1-week default
+  <FilesMatch "^(robots\.txt|sitemap\.xml)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
   </FilesMatch>
 
   # llms.txt — UTF-8 text/markdown for LLM/agent discovery

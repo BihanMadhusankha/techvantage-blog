@@ -1,5 +1,14 @@
 [
   {
+    "title": "How I Built a Photorealistic 3D Documentary of Sri Lanka's Kuttam Pokuna on a 6GB RTX 3050",
+    "slug": "kuttam-pokuna-3d-blender-remotion-rtx-3050",
+    "url": "https://www.techvantage.blog/blog/kuttam-pokuna-3d-blender-remotion-rtx-3050/",
+    "description": "How I recreated Sri Lanka's 1,400-year-old Kuttam Pokuna in 100% code-driven 3D using Blender 5.3 Cycles OptiX, Python, and Remotion on a 6GB RTX 3050.",
+    "category": "Tutorials",
+    "date": "2026-12-25",
+    "author": "Bihan Madhusankha"
+  },
+  {
     "title": "Meta Hit With Historic $25B Privacy Judgment as New Mexico AG Puts Frontier AI on Notice",
     "slug": "meta-25-billion-judgment-new-mexico-ag-ai-probe-2026",
     "url": "https://www.techvantage.blog/blog/meta-25-billion-judgment-new-mexico-ag-ai-probe-2026/",
